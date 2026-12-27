@@ -231,7 +231,7 @@ Every file is as its author released it, but for the changes named here. The own
 
 Libraries that some of them need lie inside too: Fabric Language Kotlin 1.14.4+kotlin.2.5.0 by FabricMC (Apache-2.0); Fzzy Config 0.7.7+26.1 by fzzyhmstrs (Timefall Development Licence - Modified 1.3).
 
-**Changed:** Shine 2.0.0 is made for Sodium 0.8. Two of its handlers take the two arguments that Sodium 0.9.4 adds, and three lines of its shader name a variable as this Sodium does (`tools/content/patch/Shine.java`). Nothing else in it is touched.
+**Changed:** Shine 2.0.0 is made for Sodium 0.8. Two of its handlers take the two arguments that Sodium 0.9.4 adds, and three lines of its shader name a variable as this Sodium does (`tools/content/patch/Shine.java`). For speed the widest pictures of its glow are drawn a quarter as large, and dark places leave its shaders earlier. Nothing else in it is touched.
 
 ### Resource packs
 
@@ -262,7 +262,7 @@ All of them are switched on at first, in this order (the last one lies on top), 
 | Animated Rainbow XP Bar | 1.3 | johnnymayodev | https://modrinth.com/resourcepack/animated-rainbow-experience-bar | not named in the file; see its page |
 | Small Caps Font | 1.4b | on its page | https://modrinth.com/resourcepack/small-caps-font | All rights reserved (its page) |
 
-**Changed**, so that they run on Minecraft 26.1.2 (each reason is in `tools/content/packs.json`): the versions of the game a pack says it is for; files for other versions, for blocks this version does not have, and leftovers of the authors' computers are left out. Visual Effects+ loses its versions of the game's, Sodium's and Polytone's shaders, made for 26.3, and eighteen shaders of its own particles name their includes as 26.1.2 does. Immersive Interfaces' shaders ask for one variable in an older way, so that they need no OpenGL 4.6.
+**Changed**, so that they run on Minecraft 26.1.2 (each reason is in `tools/content/packs.json`): the versions of the game a pack says it is for; files for other versions, for blocks this version does not have, and leftovers of the authors' computers are left out. Visual Effects+ loses its versions of the game's, Sodium's and Polytone's shaders, made for 26.3, and eighteen shaders of its own particles name their includes as 26.1.2 does. Immersive Interfaces' shaders ask for one variable in an older way, so that they need no OpenGL 4.6. The wind of Visual Effects+ gets small shaders of our own (`tools/content/add/visual-effects-plus`), and Overlays loses its rules for the sides of grass blocks, which only the mod Respackopts can switch.
 
 ### Ideas
 
