@@ -120,6 +120,7 @@ No code and no picture of these is inside; an idea of theirs is.
 | The wandering worm's skin, its hole and its shot, its trophy, sounds and music | Alex's Mobs (the Void Worm), by Alexthe668, Carro1001 and the others named above; music and sounds as credited there; **its authors are still to be asked**. Its body, moves, fight and hunt are ours |
 | The submarine (shape, pictures, sounds) and the scale diving suit's icons | Alex's Caves, by AlexModGuy; Continued for this Minecraft by its maintainers. The second seat, sonar, second hull and all code are ours |
 | The planets' skies: dusk in layers, stars that twinkle, comets | Skybox Overhaul, by Talek (CC0-1.0) |
+| A chunk's blocks are read on the thread that receives them, not on the one that draws (`look/ReadAhead`) | Uranium 0.1.2, LGPL-3.0-only (`licenses/LGPL-3.0.md`): its way; written anew here for a world that is a cube |
 | Mist, fog, drizzle, hail, wind, rainbows and storms one sees coming, and a detector for them | Advanced Weather, by Antop90fr1 (MIT); all code is ours |
 | A walking vehicle with eight legs that crosses any ground | Factorio's Spidertron, by Wube Software; every pixel and line of code is ours |
 
@@ -184,6 +185,7 @@ Every file is as its author released it, but for the changes named here. The own
 | Smooth Swapping | 0.9.9 | Schauweg, Riflusso | https://modrinth.com/mod/smooth-swapping | GNU LGPL 3.0 |
 | SmoothCamera | 1.1.1 | Myowiri | https://modrinth.com/mod/smoothcamera | CC0-1.0 |
 | SmoothGui | 2.1.1 | Ezzenix | https://modrinth.com/mod/smooth-gui | MIT |
+| Shoulder Surfing Reloaded | 5.1.1 | Exopandora | https://modrinth.com/mod/shoulder-surfing-reloaded | MIT |
 | Sound Physics Remastered | 1.5.5+26.1.2 | Sonic Ether, vlad2305m, Max Henkel, Saint | https://modrinth.com/mod/sound-physics-remastered | GPL |
 | Status Effect Bars | 1.0.11 | A5b84 | https://modrinth.com/mod/status-effect-bars | LGPL-3.0-or-later |
 | Swinging Lanterns | 26.1-26.1.2-2.2.1 | Rilith | https://modrinth.com/mod/swinging-lanterns | All Rights Reserved |
