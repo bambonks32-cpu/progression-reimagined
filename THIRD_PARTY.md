@@ -64,6 +64,7 @@ The game's start downloads their authors' own files from Modrinth into the mods 
 | Player Animation Library 1.3.1 | ZigyTheBird, dima_dencep | MIT | Needed by Emotecraft |
 | Fabric Language Kotlin 1.14.4 | FabricMC | Apache-2.0 | Needed by Fzzy Config |
 | Spider Overhaul 0.1.1 | Chybx | two answers: All Rights Reserved on its page, CC0-1.0 in its repository and in the licence file of its jar; so it is only fetched, never carried | Spiders for each climate |
+| Iris 1.11.4 | coderbot, IMS212, Justsnoopy30, FoundationGames | LGPL-3.0-only | Shader packs; no longer offered (2026-12-30), nobody is sent it |
 
 ## Mods ported to this version
 
@@ -82,6 +83,7 @@ Written for another version or loader and carried over to Fabric 26.1.2 for this
 | Hybrid Aquatic 1.8.0, unreleased (branch `26.1.2-1.8`, commit 483c1c86) | Hybrid Labs | "Hybrid Labs - All Rights Reserved" is all its LICENSE says; Modrinth names the same; **its authors are still to be asked: in no published jar until then** (made only with `-Phybridaquatic=true`) | Twenty-five creatures of the sea: their models, pictures and moves, and the pictures of seven things they leave, with code of our own. Left out: every other animal, its blocks, plants, armour, tools, book, structures and minibosses, and the libraries GeckoLib and Fabric Language Kotlin |
 | Alex's Mobs, from Alex's Mobs Continued 2.3.0 for Fabric 26.1.2 | Alexthe668, Carro1001, Paint_Ninja, Lynk, Codx.io | LGPL-3.0 (`licenses/LGPL-3.0.md`); **its authors are still to be asked: in no published jar until then** (made only with `-Palexsmobs=true`) | Eleven creatures so far (froststalker, tusklin, guster, rocky roller, tarantula hawk, anaconda, bone serpent, soul vulture, murmur, cachalot whale, giant squid), one behaviour each: their models, textures, moves and sounds, with code of our own. Left out: every other animal, its book, tab, advancements, structures, armour, weapons, potions and its library CodxLib |
 | Nirvana 2.0.11 | Team Galena | code MIT, its pictures, models and sounds All Rights Reserved (`licenses/nirvana.md`); **waiting for its authors' answer on those: in no published jar until then** (made only with `-Pnirvana=true`) | Hemp and what is made of it, ported from Fabric 1.21.1 without Registrate and without its parts for JEI, Create and Forge. Ours: the hemp grows wild on the jungle planet only, and the hemp creeper and the leatherworker's trades with it; bosses take no notice of Peace; plain names; the spawn egg's picture. `docs/PATCHES.md` |
+| Adaptive Skin Weathering 1.2.7 | blagoslav | LGPL-3.0-or-later (`licenses/skin_weathering.txt`) | Mud, sand, dust, snow, blood, water, soot and frost on the skins of players: its rules, numbers, colours and its 35 pictures, from its Fabric 26.2 jar, with code of our own that lays the dirt over a copy of the skin. Left out: its effects for other mods, its parts for Create, Supplementaries, First Person Model and Iris, the breath and its settings screen. `docs/PATCHES.md` |
 
 ## Pictures and sounds taken from others
 
@@ -140,7 +142,6 @@ Every file is as its author released it, but for the changes named here. The own
 | AmbientSounds | 6.3.6 | CreativeMD, AriaFreeze | https://modrinth.com/mod/ambientsounds | LGPL-3.0-only |
 | AppleSkin | 3.0.10+mc26.1.2 | squeek502 | https://modrinth.com/mod/appleskin | Unlicense |
 | Ayame PaperDoll | 5.0.1+26.1 | Lucun_Ji(Original author), HappyRespawnanchor | https://modrinth.com/mod/ayame-paperdoll | LGPL-3.0-or-later |
-| Better Smoke | 0.1.1 | Marlilo | https://modrinth.com/mod/better-smoke | MIT |
 | Cave Dust | 3.1.0 | LizIsTired | https://modrinth.com/mod/cave-dust | MPL-2.0 |
 | Cinematic Respawn | 1.5.0 | VoKaP | https://modrinth.com/mod/cinematic-respawn | All Rights Reserved |
 | Cold Breath | 1.6.1 | Developer | https://modrinth.com/mod/cold-breath | MIT |
@@ -177,7 +178,6 @@ Every file is as its author released it, but for the changes named here. The own
 | Punchy | 3.2c | Punchy | https://modrinth.com/mod/punchy-fpa | ARR |
 | Reactions | 0.9.4 | Tochuuu | https://modrinth.com/mod/playereactions | GPL-3.0 |
 | Resourcify | 1.8.8 | DeDiamondPro | https://modrinth.com/mod/resourcify | LGPL 3.0 |
-| Ripple | 1.2.0 | Noslow | https://modrinth.com/mod/ripple | ARR |
 | root project 'Prism' | 1.1.1 | Grend | https://modrinth.com/mod/prism-lib | CC BY-NC-ND 4.0 |
 | Satisfying Buttons | 2.0.0+26.1.2-fabric | ol1v3 | https://modrinth.com/mod/satisfying-buttons | ol1v3's MMC License |
 | Shine | 2.0.0+26.1.x | tapeQ | https://modrinth.com/mod/shine | All Rights Reserved |
