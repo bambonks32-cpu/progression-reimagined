@@ -64,7 +64,7 @@ The game's start downloads their authors' own files from Modrinth into the mods 
 | Player Animation Library 1.3.1 | ZigyTheBird, dima_dencep | MIT | Needed by Emotecraft |
 | Fabric Language Kotlin 1.14.4 | FabricMC | Apache-2.0 | Needed by Fzzy Config |
 | Spider Overhaul 0.1.1 | Chybx | two answers: All Rights Reserved on its page, CC0-1.0 in its repository and in the licence file of its jar; so it is only fetched, never carried | Spiders for each climate |
-| Iris 1.11.4 | coderbot, IMS212, Justsnoopy30, FoundationGames | LGPL-3.0-only | Shader packs; no longer offered (2026-12-30), nobody is sent it |
+| Iris 1.11.4 | coderbot, IMS212, Justsnoopy30, FoundationGames | LGPL-3.0-only | Shader packs; fetched from its own page for who ticks "Shaders (Iris)" (since 1.0.12), never inside our jar |
 
 ## Mods ported to this version
 
