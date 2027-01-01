@@ -88,7 +88,7 @@ Written for another version or loader and carried over to Fabric 26.1.2 for this
 | Reactive Music 1.3.5 | CircuitLord | GPL-3.0-only (`licenses/reactive_music.txt`) | Songs for the place, the hour, the weather and the fight: its rules and its list of songs, with code of our own (`src/reactivemusic`). No song is in the jar: each comes down the first time it fits, into `reactivemusic/` of the game's folder. `docs/PATCHES.md` |
 | Table Top Craft 7.0.1 (1.20.4) | andrew0030 | LGPL-3.0 (in the mod's resources) | Chess with its timer, Connect Four and Tic Tac Toe: its chess engine, its pieces and pictures; blocks, drawing and screens of our own (`src/tabletopcraft`) |
 | Cuffed: Fabric Edition 1.3.15 | Lazr Productions; Fabric by mishtok | GPL-3.0 | Handcuffs, shackles, keys, cells (`src/cuffed`) |
-| Hedge's Bestiary 1.1.4 | hedg3e | MIT; its pictures all rights reserved | Some of its creatures, for home and other planets (`src/hedgesbestiary`) |
+| Hedge's Bestiary 1.1.4 | hedg3e | MIT; its pictures all rights reserved | Ten of its creatures, for other planets (`src/hedgesbestiary`) |
 | Trotting Wagons 21.0.2 | Favouriteless; art by AbstractPortrait | all rights reserved (its page) | Three wagons drawn by two horses (`src/trottingwagons`) |
 | Weather Glass 0.6.2 | duffopuffo | MIT on its page, PolyForm Shield 1.0.0 in the jar | Rain, frost and mist on windows (`src/weatherglass`) |
 
