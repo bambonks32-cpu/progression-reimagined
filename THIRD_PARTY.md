@@ -189,6 +189,7 @@ Every file is as its author released it, but for the changes named here. The own
 | Shoulder Surfing Reloaded | 5.1.1 | Exopandora | https://modrinth.com/mod/shoulder-surfing-reloaded | MIT |
 | Sound Physics Remastered | 1.5.5+26.1.2 | Sonic Ether, vlad2305m, Max Henkel, Saint | https://modrinth.com/mod/sound-physics-remastered | GPL |
 | Status Effect Bars | 1.0.11 | A5b84 | https://modrinth.com/mod/status-effect-bars | LGPL-3.0-or-later |
+| Stupid Block Animations | 0.1.3+26.1-fabric | FNN | https://modrinth.com/mod/stupid-block-animations | Stupid Block Animations License: to hand it on takes the author's written permission |
 | Swinging Lanterns | 26.1-26.1.2-2.2.1 | Rilith | https://modrinth.com/mod/swinging-lanterns | All Rights Reserved |
 | Tightfire | 1.0-SNAPSHOT | AmyMialee, 8onfire | https://modrinth.com/mod/tightfire | All-Rights-Reserved |
 | TxniLib | 2.1.0+26.1.2-fabric | ol1v3 | https://modrinth.com/mod/txnilib | MIT |
