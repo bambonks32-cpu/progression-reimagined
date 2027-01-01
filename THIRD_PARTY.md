@@ -86,6 +86,11 @@ Written for another version or loader and carried over to Fabric 26.1.2 for this
 | Adaptive Skin Weathering 1.2.7 | blagoslav | LGPL-3.0-or-later (`licenses/skin_weathering.txt`) | Mud, sand, dust, snow, blood, water, soot and frost on the skins of players: its rules, numbers, colours and its 35 pictures, from its Fabric 26.2 jar, with code of our own that lays the dirt over a copy of the skin. Left out: its effects for other mods, its parts for Create, Supplementaries, First Person Model and Iris, the breath and its settings screen. `docs/PATCHES.md` |
 | Reimagined Intro 4.1.0 | NoobTrieu | MIT (`licenses/reimagined_intro.txt`) | The film after the game has loaded, its sound and the cave behind the first screen, packed small; none of its code |
 | Reactive Music 1.3.5 | CircuitLord | GPL-3.0-only (`licenses/reactive_music.txt`) | Songs for the place, the hour, the weather and the fight: its rules and its list of songs, with code of our own (`src/reactivemusic`). No song is in the jar: each comes down the first time it fits, into `reactivemusic/` of the game's folder. `docs/PATCHES.md` |
+| Table Top Craft 7.0.1 (1.20.4) | andrew0030 | LGPL-3.0 (in the mod's resources) | Chess with its timer, Connect Four and Tic Tac Toe: its chess engine, its pieces and pictures; blocks, drawing and screens of our own (`src/tabletopcraft`) |
+| Cuffed: Fabric Edition 1.3.15 | Lazr Productions; Fabric by mishtok | GPL-3.0 | Handcuffs, shackles, keys, cells (`src/cuffed`) |
+| Hedge's Bestiary 1.1.4 | hedg3e | MIT; its pictures all rights reserved | Some of its creatures, for home and other planets (`src/hedgesbestiary`) |
+| Trotting Wagons 21.0.2 | Favouriteless; art by AbstractPortrait | all rights reserved (its page) | Three wagons drawn by two horses (`src/trottingwagons`) |
+| Weather Glass 0.6.2 | duffopuffo | MIT on its page, PolyForm Shield 1.0.0 in the jar | Rain, frost and mist on windows (`src/weatherglass`) |
 
 ## Pictures and sounds taken from others
 
@@ -250,6 +255,8 @@ All of them are switched on at first, in this order (the last one lies on top), 
 | McAlive: Grass | Grass_V1.1 | Vesper321 | https://modrinth.com/resourcepack/mcalivegrass | CC BY-NC-ND 4.0 (its page) |
 | Musgo | 6.4 | Klauzera | https://www.curseforge.com/minecraft/texture-packs/musgo | All rights reserved (its page) |
 | Nature X | 26.0.1 | Huthaifa | https://modrinth.com/resourcepack/nature-x | All rights reserved (its page and its own Copyright.txt) |
+| Simple Grass Flowers | 2.0.0 | 2DWisp | https://modrinth.com/resourcepack/simple-grass-flowers | CC BY-NC-ND 4.0 (its Read Me.txt) |
+| Fancy Crops | 1.3 | Bee (bebebea_loste) | https://modrinth.com/resourcepack/fancy-crops | not named in the file; see its page |
 | Overlays | v15 | Sandw | https://modrinth.com/resourcepack/overlays | its own LICENSE file, which stays inside the pack |
 | Biome Bloom | 1.5 | on its page | https://modrinth.com/resourcepack/biome_bloom | not named in the file; see its page |
 | Visual Effects+ | 1.5.1 | dosya | https://modrinth.com/resourcepack/visual-effects-plus | not named in the file; see its page |
